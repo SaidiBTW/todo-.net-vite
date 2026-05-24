@@ -35,7 +35,7 @@ cd backend
 dotnet restore
 dotnet run
 ```
-The API will be available at `http://localhost:5000` (or `http://localhost:5001` for HTTPS).
+The API will be available at `http://localhost:5015`.
 
 ### 2. Run the Frontend
 ```bash
